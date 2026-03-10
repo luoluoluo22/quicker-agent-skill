@@ -1,0 +1,55 @@
+﻿{
+  "ActionId": "3eebe8d9-0000-0000-0000-a9e4740b0001",
+  "SharedActionId": "00000000-0000-0000-0000-000000000000",
+  "Title": "Agent_Hub",
+  "Description": "接收本机 Agent 传来的协议临时文件，解析协议并在 Quicker 环境内执行原生能力，并将结果写回指定文件。",
+  "Keywords": "Agent,RPC,Hub,Router",
+  "ChangeLog": "v1.0 初始化中枢",
+  "ShareUrl": "",
+  "Icon": "fa:Solid_NetworkWired:#2B86ED",
+  "Variables": [
+    {
+      "Type": 2,
+      "Key": "后台执行线程",
+      "DefaultValue": "false",
+      "IsInput": true,
+      "Desc": "是否在后台执行（对UI交互动作需为false，Hub涉及剪贴板操作，必须位于主线程）"
+    },
+    {
+      "Type": 0,
+      "Desc": "结果文本(自动)",
+      "IsOutput": false,
+      "Key": "text"
+    },
+    {
+      "Type": 0,
+      "Desc": "返回值(自动)",
+      "IsOutput": false,
+      "Key": "rtn"
+    },
+    {
+      "Type": 0,
+      "Desc": "错误信息(自动)",
+      "IsOutput": false,
+      "Key": "errMessage"
+    },
+    {
+      "Type": 0,
+      "Desc": "菜单参数(自动)",
+      "IsOutput": false,
+      "Key": "menuKey"
+    },
+    {
+      "Type": 2,
+      "Desc": "静默启动",
+      "DefaultValue": "true",
+      "IsInput": false,
+      "Key": "silent"
+    }
+  ],
+  "Menus": {},
+  "References": [
+    "Newtonsoft.Json.dll",
+    "PresentationCore.dll"
+  ]
+}
